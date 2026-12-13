@@ -1,36 +1,33 @@
-# Rainbet referral code: GOLD100 (as of November 2026)
+# Rainbet referral code GOLD100: 72-hour rakeback boost
 
-**Use GOLD100 as your Rainbet referral code.** Open the "Referral Code (optional)" line on the Rainbet Register form, type GOLD100, then finish creating your account.
+Registering at Rainbet? **GOLD100** is the referral code to put in, and it comes with a 20% rakeback boost for your first 72 hours.
 
-![Rainbet Register form with the referral code field open and GOLD100 entered](signup-field.png)
+| Code | Offer | Where to enter | Updated |
+|---|---|---|---|
+| GOLD100 | 20% rakeback boost, first 72 hours | Referral Code (optional) on Register | December 2026 |
 
-## Where does the code go on Rainbet?
+## Steps
 
-The Register form folds the code field away under a "Referral Code (optional)" line. Click it to expand the box, then enter the code. It only counts if it's there when the account is created.
+- Start on the Rainbet registration screen.
+- Complete the basic account details.
+- In the referral line, type `GOLD100`.
+- Create the account and start playing inside the 72-hour window.
 
-## Step by step
+## Planning the 72 hours
 
-1. Click Register on Rainbet.
-2. Fill in email, username and password.
-3. Expand "Referral Code (optional)".
-4. Enter `GOLD100` (capital letters, two zeros).
-5. Submit the form.
+The boost covers your first 72 hours, so choose a time when you can play, then register, and the boosted rakeback covers the sessions you intended.
 
-## What does the code unlock?
+## Notes
 
-Rainbet runs its own referral program and publishes the current terms on its site. We don't quote amounts, since they change.
+- The code is a one-time entry at registration.
+- The boost sits on top of the ordinary rakeback Rainbet already pays.
+- Players search it as a promo, bonus or referral code. The field itself says referral code.
 
-## Why might GOLD100 not stick?
+## Questions
 
-- The field was never expanded, so it stayed empty.
-- Autofill added a space.
-- The account already existed before the code was entered.
+**Does the same code work on desktop and phone?** Yes, the field is on both versions of the Register form.
 
-## Short FAQ
-
-**Is this a promo code too?** People call it a promo, bonus or invite code. On Rainbet it goes in the referral code field.
-
-**Does capitalisation matter?** Type it in capitals to be safe.
+**Is the code entered more than once?** No, once at registration.
 
 ---
-*18+ only. Please gamble responsibly and only where it is legal for you. Disclosure: GOLD100 is our referral code; we may receive a reward when it is used.*
+*18+ only. Gamble responsibly. Disclosure: GOLD100 is our referral code and we may be rewarded when it is used.*
